@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./assets/readme-cover-zh.webp" alt="Hackathon Auto Judge：挂着奖章的天平" width="100%">
+</p>
+
+<p align="center">
   <h1 align="center">⚖️ Hackathon Auto Judge</h1>
   <p align="center">
     <strong>AI 驱动的黑客松项目评审平台</strong>

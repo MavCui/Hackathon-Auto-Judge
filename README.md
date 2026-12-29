@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="./assets/readme-cover.webp" alt="Hackathon Auto Judge: a balance scale with a rosette" width="100%">
+</p>
+
+<p align="center">
   <h1 align="center">⚖️ Hackathon Auto Judge</h1>
   <p align="center">
     <strong>AI-powered evaluation platform for hackathon projects</strong>
