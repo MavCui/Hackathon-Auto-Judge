@@ -9,8 +9,8 @@
   <p align="center">
     <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10+-blue.svg" alt="Python 3.10+"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License: MIT"></a>
-    <a href="https://github.com/ZhanlinCui/Hackathon-Auto-Judge/stargazers"><img src="https://img.shields.io/github/stars/ZhanlinCui/Hackathon-Auto-Judge?style=social" alt="GitHub Stars"></a>
-    <a href="https://github.com/ZhanlinCui/Hackathon-Auto-Judge/issues"><img src="https://img.shields.io/github/issues/ZhanlinCui/Hackathon-Auto-Judge" alt="Issues"></a>
+    <a href="https://github.com/MavCui/Hackathon-Auto-Judge/stargazers"><img src="https://img.shields.io/github/stars/MavCui/Hackathon-Auto-Judge?style=social" alt="GitHub Stars"></a>
+    <a href="https://github.com/MavCui/Hackathon-Auto-Judge/issues"><img src="https://img.shields.io/github/issues/MavCui/Hackathon-Auto-Judge" alt="Issues"></a>
   </p>
   <p align="center">
     <a href="README.md">🇺🇸 English</a> · <a href="#-快速开始">快速开始</a> · <a href="http://127.0.0.1:8000/docs">API 文档</a>
@@ -107,7 +107,7 @@ graph LR
 **1. 安装**
 
 ```bash
-git clone https://github.com/ZhanlinCui/Hackathon-Auto-Judge.git
+git clone https://github.com/MavCui/Hackathon-Auto-Judge.git
 cd Hackathon-Auto-Judge
 pip install -e .
 ```
